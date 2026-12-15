@@ -12,7 +12,7 @@ export const metadata: Metadata = pageMeta(
 
 export default function Privacy() {
   return (
-    <ProsePage title="Privacy Policy" crumb="Privacy" intro="Last updated December 14, 2026">
+    <ProsePage title="Privacy Policy" crumb="Privacy" intro="Last updated December 15, 2026">
       <JsonLd data={breadcrumbs('Privacy Policy', '/privacy')} />
       <p>
         {SITE_NAME} is made by {PUBLISHER} (“we”). This policy covers the {SITE_NAME} app for iPhone and Android and
@@ -27,9 +27,10 @@ export default function Privacy() {
 
       <h2>This website</h2>
       <p>
-        This website uses PostHog to count anonymous usage events, such as pages viewed, demo games played and store
-        buttons clicked, together with basic browser information. We use this to improve the site. It is not used for
-        advertising.
+        This website uses our own analytics, with no analytics cookies. We record the pages viewed, the site or
+        campaign link that brought you here, your country, demo games played and store buttons clicked. To count
+        visitors, we turn your IP address and browser type into a code that changes every day. We store the code with
+        these records, but not your IP address. We use this to improve the site. It is not used for advertising.
       </p>
 
       <h2>Children</h2>

@@ -1,11 +1,12 @@
-import posthog from 'posthog-js';
+import { trackPageview } from '@/lib/analytics';
 
-const key = process.env.NEXT_PUBLIC_POSTHOG_KEY;
+// Chrome can load a page in the background before anyone has opened it
+if ('prerendering' in document && document.prerendering) {
+  document.addEventListener('prerenderingchange', () => trackPageview(), { once: true });
+} else {
+  trackPageview();
+}
 
-if (key) {
-  posthog.init(key, {
-    api_host: process.env.NEXT_PUBLIC_POSTHOG_HOST || 'https://us.i.posthog.com',
-    capture_pageview: 'history_change',
-    person_profiles: 'identified_only',
-  });
+export function onRouterTransitionStart(url: string) {
+  trackPageview(url);
 }
