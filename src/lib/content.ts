@@ -1,4 +1,4 @@
-// Copy follows the game repo (~/code/games/card-heist): crew from src/data/crew.ts, locations from
+// Copy follows the game repo (~/code/card-heist/app): crew from src/data/crew.ts, locations from
 // src/data/locations.ts, rules from the act help modals.
 
 export const ACTS = [
